@@ -59,7 +59,7 @@
 
 页面需要 | method | url 
 ---|---|---
-搜索框 | GET| /company/:lcid
+暂无 | GET| /company/:lcid
 
 返回结果：
 ```
@@ -84,7 +84,7 @@
 
 页面需要 | method | url 
 ---|---|---
-搜索框 | GET| /company/:lcid/maininvest
+暂无 | GET| /company/:lcid/maininvest
 
 ```
 {
@@ -119,7 +119,7 @@
 
 页面需要 | method | url 
 ---|---|---
-搜索框 | GET| /company/:lcid/investment
+暂无 | GET| /company/:lcid/investment
 
 ```
 {
